@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+
+# Output
+output/
+
+# Dependencies
+node_modules/
+
+# Sensitive / env
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large binary files (OCR data, images)
+*.traineddata
+*.jpg
+*.png
